@@ -1247,6 +1247,60 @@ h1 em{
 .s2-paid{ opacity:0; }
 .pane.active .s2-paid{ animation:fadeUp .6s var(--ease) 3.4s forwards; }
 
+/* ····· greenlit ····· */
+.gl-plan > rect,
+.gl-card > rect{ fill:rgba(150,200,235,.06); stroke:rgba(160,205,240,.26); stroke-width:1; }
+.gl-plan,.gl-card{ opacity:0; }
+.pane.active .gl-plan{ animation:fadeUp .7s var(--ease) var(--d,.2s) forwards; }
+.pane.active .gl-card{ animation:fadeUp .7s var(--ease) 2.25s forwards; }
+.pane.active .gl-card.merge{ animation-delay:3.1s; }
+
+.gl-bars rect{ fill:rgba(130,180,225,.3); stroke:none; opacity:0; }
+.pane.active .gl-bars rect{ animation:fadeUp .6s var(--ease) var(--d,.5s) forwards; }
+
+/* the agent that is deliberately left alone — precision, drawn */
+.gl-quiet rect{ fill:none; stroke:rgba(130,180,225,.22); stroke-width:1; stroke-dasharray:3 3; }
+.gl-quiet{ opacity:0; }
+.pane.active .gl-quiet{ animation:fadeDim .6s var(--ease) 2.9s forwards; }
+
+.gl-edges path{
+  fill:none; stroke:rgba(130,180,225,.3); stroke-width:1.1;
+  stroke-dasharray:var(--len,120); stroke-dashoffset:var(--len,120);
+}
+.gl-edges path.cross{ stroke:rgba(95,220,236,.42); }
+.pane.active .gl-edges path{ animation:draw 1.1s var(--ease) .55s forwards; }
+/* the long one is jon's plan reaching the symbol maya also claimed */
+.pane.active .gl-edges path:nth-child(3){ animation-duration:1.5s; }
+
+.gl-sym rect{ fill:rgba(12,32,64,.9); stroke:rgba(130,180,225,.4); stroke-width:1.1; }
+.gl-sym{ opacity:0; transform-box:fill-box; transform-origin:center; }
+.pane.active .gl-sym{ animation:popIn .6s var(--ease) var(--d,1.15s) forwards; }
+.gl-sym.clash rect{ fill:rgba(95,220,236,.14); stroke:#8FEDF7; }
+.pane.active .gl-sym.clash{
+  animation:popIn .6s var(--ease) var(--d,1.15s) forwards,
+            winLit 3.6s var(--ease) 2s infinite;
+}
+.gl-mark{ fill:var(--lume); opacity:0; }
+.pane.active .gl-mark{ animation:fadeUp .6s var(--ease) 1.8s forwards; }
+
+.gl-feed,.gl-drop{
+  fill:none; stroke:rgba(95,220,236,.4); stroke-width:1; marker-end:url(#gla);
+  stroke-dasharray:var(--len,44); stroke-dashoffset:var(--len,44);
+}
+.pane.active .gl-feed{ animation:draw .7s var(--ease) 2.05s forwards; }
+.pane.active .gl-drop{ animation:draw .6s var(--ease) 2.95s forwards; }
+#gla path{ fill:rgba(150,200,235,.7); }
+
+.gl-check circle{ fill:rgba(95,220,236,.2); stroke:var(--lume); stroke-width:1.1; }
+.gl-check path{
+  fill:none; stroke:var(--lume); stroke-width:1.6;
+  stroke-linecap:round; stroke-linejoin:round;
+}
+.gl-check{ opacity:0; transform-box:fill-box; transform-origin:center; }
+.pane.active .gl-check{ animation:popIn .5s var(--ease) 2.8s forwards; }
+.gl-zero{ fill:var(--lume); opacity:0; }
+.pane.active .gl-zero{ animation:fadeUp .6s var(--ease) 3.5s forwards; }
+
 /* ── contact ──────────────────────────────────────────────────────── */
 
 .contact{
@@ -1395,5 +1449,8 @@ h1 em{
   .s2-seller,.s2-buyer,.s2-feed{ stroke-dashoffset:0; }
   .s2-band,.s2-floor,.s2-none,.s2-dots circle,.s2-deal,.s2-price,
   .s2-card,.s2-lines rect,.s2-check,.s2-paid{ opacity:1; }
+  .gl-edges path,.gl-feed,.gl-drop{ stroke-dashoffset:0; }
+  .gl-plan,.gl-card,.gl-bars rect,.gl-sym,.gl-mark,.gl-check,.gl-zero{ opacity:1; }
+  .gl-quiet{ opacity:.3 !important; }
   .dn-pins .miss{ opacity:.28 !important; }
 }

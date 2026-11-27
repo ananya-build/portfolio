@@ -1216,8 +1216,7 @@
             <span class="pane-year">Nov 2026–now</span>
             <h3>Greenlit</h3>
             <p class="pane-meta">
-              Coordination for coding agents that share one repo · cofounder and CEO ·
-              grlt.ai
+              Coding agents, in sync · cofounder and CEO · grlt.ai
             </p>
           </header>
 
@@ -1225,7 +1224,7 @@
             <div class="col-left">
             <div class="scene" data-scene-host="grlt">
               <svg viewBox="0 0 460 260" class="scene-svg" role="img"
-                   aria-label="Two agents’ plans on the left fan out into the files and symbols each one is predicted to touch. One symbol, get_orders(), is predicted by both and lights up as a clash before any code exists. A single note goes out to one agent; the other is left alone; and the work merges clean with its tests passing.">
+                   aria-label="Two agents run side by side toward a merge. Dashed paths show where the two were about to collide, and that point is ringed and lit before either has written any code. A note goes to one agent only, the other is left alone, and both arrive in sync.">
                 <defs>
                   <marker id="gla" viewBox="0 0 8 8" refX="6.4" refY="4"
                           markerWidth="6" markerHeight="6" orient="auto-start-reverse">
@@ -1233,102 +1232,49 @@
                   </marker>
                 </defs>
 
-                <text class="tiny" x="66" y="30">plans</text>
-                <text class="tiny" x="389" y="30">one note</text>
+                <text class="tiny" x="88" y="72">maya’s agent</text>
+                <path class="gl-lane" d="M52 84 H300" style="--len:248"/>
 
-                <!-- each agent's plan, in prose, before it has written anything -->
-                <g class="gl-plan" style="--d:.2s">
-                  <rect x="14" y="52" width="104" height="40" rx="10"/>
-                  <text class="tiny" x="66" y="68">maya · plan</text>
-                  <g class="gl-bars">
-                    <rect x="28" y="76" width="66" height="4" rx="2" style="--d:.5s"/>
-                    <rect x="28" y="84" width="44" height="4" rx="2" style="--d:.6s"/>
-                  </g>
-                </g>
+                <text class="tiny" x="84" y="212">jon’s agent</text>
+                <path class="gl-lane" d="M52 184 H300" style="--len:248"/>
 
-                <g class="gl-plan" style="--d:.35s">
-                  <rect x="14" y="142" width="104" height="40" rx="10"/>
-                  <text class="tiny" x="66" y="158">jon · plan</text>
-                  <g class="gl-bars">
-                    <rect x="28" y="166" width="70" height="4" rx="2" style="--d:.65s"/>
-                    <rect x="28" y="174" width="42" height="4" rx="2" style="--d:.75s"/>
-                  </g>
-                </g>
+                <!-- where the two were headed, before either wrote anything -->
+                <path class="gl-ghost" d="M152 84 C182 84, 190 112, 202 126"/>
+                <path class="gl-ghost" d="M152 184 C182 184, 190 148, 202 134"/>
 
-                <g class="gl-quiet">
-                  <rect x="14" y="196" width="104" height="20" rx="8"/>
-                  <text class="tiny" x="66" y="210">jon · not told</text>
-                </g>
-
-                <g class="gl-edges">
-                  <path class="cross" d="M118 70 C138 70, 142 61, 164 61" style="--len:60"/>
-                  <path d="M118 78 C138 84, 142 101, 164 101" style="--len:64"/>
-                  <path class="cross" d="M118 154 C142 148, 140 74, 164 62" style="--len:150"/>
-                  <path d="M118 170 C138 174, 142 183, 164 183" style="--len:64"/>
-                </g>
-
-                <text class="tiny gl-mark" x="228" y="42">clash · before any edit</text>
-
-                <g class="gl-sym clash" style="--d:1.15s">
-                  <rect x="168" y="50" width="120" height="22" rx="8"/>
-                  <text class="tiny" x="228" y="65">get_orders()</text>
-                </g>
-                <g class="gl-sym" style="--d:1.3s">
-                  <rect x="168" y="90" width="120" height="22" rx="8"/>
-                  <text class="tiny" x="228" y="105">reports.py</text>
-                </g>
-                <g class="gl-sym" style="--d:1.45s">
-                  <rect x="168" y="172" width="120" height="22" rx="8"/>
-                  <text class="tiny" x="228" y="187">live_view.py</text>
-                </g>
-
-                <path class="gl-feed" d="M292 61 C314 61, 312 68, 330 70" style="--len:44"/>
+                <g transform="translate(212 130)"><g class="gl-ring">
+                  <circle r="11"/>
+                </g></g>
+                <text class="tiny gl-mark" x="212" y="160">about to collide</text>
 
                 <g class="gl-card">
-                  <rect x="332" y="44" width="114" height="66" rx="12"/>
-                  <text class="tiny" x="389" y="64">note → maya</text>
-                  <g class="gl-bars">
-                    <rect x="346" y="74" width="86" height="4" rx="2" style="--d:2.5s"/>
-                    <rect x="346" y="82" width="62" height="4" rx="2" style="--d:2.6s"/>
-                  </g>
-                  <g transform="translate(389 96)"><g class="gl-check">
-                    <circle r="9"/>
-                    <path d="M-3.8 .4 l2.7 2.9 5 -5.9"/>
-                  </g></g>
+                  <rect x="100" y="30" width="104" height="28" rx="9"/>
+                  <text class="tiny" x="152" y="48">heads up · maya</text>
                 </g>
+                <path class="gl-tap" d="M152 58 V78" style="--len:20"/>
 
-                <path class="gl-drop" d="M389 114 V136" style="--len:22"/>
+                <text class="tiny gl-quiet" x="252" y="204">jon · not told</text>
+
+                <path class="gl-feed" d="M300 84 C320 84, 318 104, 328 114" style="--len:44"/>
+                <path class="gl-feed" d="M300 184 C320 184, 318 160, 328 148" style="--len:44"/>
 
                 <g class="gl-card merge">
-                  <rect x="332" y="140" width="114" height="66" rx="12"/>
-                  <text class="tiny" x="389" y="162">merged clean</text>
-                  <text class="tiny gl-zero" x="389" y="186">0 conflicts</text>
+                  <rect x="332" y="96" width="106" height="68" rx="12"/>
+                  <text class="tiny" x="385" y="122">in sync</text>
+                  <g transform="translate(385 140)"><g class="gl-check">
+                    <circle r="10"/>
+                    <path d="M-4.2 .4 l3 3.2 5.6 -6.6"/>
+                  </g></g>
                 </g>
-
-                <text class="tiny" x="214" y="238">predicted from plan text, not from code</text>
               </svg>
             </div>
 
 
               <ul class="notes">
-                <li>The <b>forecaster</b> reads an agent’s plan — prose, before a single edit —
-                    against a repo index, and predicts the files and symbols it will touch. That
-                    is what lets the checks fire at <b>plan time</b> instead of at merge.</li>
-                <li>The <b>contracts layer</b> fires only when code truly relies on what changed:
-                    calls resolve through imports, <b>self</b>/<b>cls</b>/<b>super()</b>,
-                    subclasses and typed receivers, and common names like <b>get</b> or
-                    <b>close</b> need typed evidence of the receiver.</li>
-                <li><b>Who hears what is a policy, not a model call.</b> A still-colliding
-                    escalation needs two people; an agent’s own change against the repo’s own
-                    tests is a note and never a person. Every false alarm a replay turns up
-                    becomes a regression test before anything else ships.</li>
-                <li>The <b>replay harness</b> re-runs real projects’ commit history as two live
-                    agents, and takes ground truth from git alone — whether a pair conflicts under
-                    <b>git merge-tree</b>, and whether a later commit fixed a line either side
-                    wrote. Nothing in the target repo is ever executed.</li>
-                <li>Every gate has a number a change isn’t allowed to make worse: unit and
-                    regression, the replay set, daily dogfooding on greenlit itself, dev teams
-                    against four arms, then a <b>frozen held-out set, run once</b>.</li>
+                <li>Two founders can now run twenty agents between them — more than any
+                    person can follow.</li>
+                <li>Spotting an overlap is easy. <b>Staying quiet unless it matters</b> is the
+                    hard part, and it’s the whole job.</li>
               </ul>
             </div>
 
@@ -1342,35 +1288,15 @@
               </p>
 
               <p>
-                Two founders can now run twenty agents between them. The agents share one repo,
-                nobody tells them when to talk, and the damage is quiet — the same feature built
-                twice, or one agent’s change breaking the plan another is already working from.
-                Greenlit reads every plan before any code is written, forecasts which of them
-                collide, and tells the one agent that needs to know.
-                <span class="hl">Spotting the overlap is easy; staying quiet is the product.</span>
+                Greenlit tells each coding agent on a team what the others are about to do,
+                before they collide.
               </p>
 
               <p>
-                Which makes the measurement the work, and that is the part I own: the forecaster
-                that predicts an agent’s edits from its plan, the layer that decides whether a
-                change really breaks something downstream, and the eval that gets to say whether
-                any of it works — metrics fixed before we looked, a seeded dev/test split whose
-                test teams never enter the repo, and the strongest frontier prompt we could write
-                as the arm to beat.
+                I’m cofounder and CEO. The part of it I own is the measurement —
+                <span class="hl">what counts as a right call, which baselines it has to beat,
+                and a held-out set we run once.</span>
               </p>
-
-              <p>
-                Before we wrote a line of it we sat down with founders and engineers running
-                agents on shared code. Teams are using it now, and every note they get rated
-                useful or noise is what tunes the next one.
-              </p>
-
-              <div class="stats">
-                <div class="stat accent"><b>Plan&nbsp;time</b><span>where it intervenes — before the first edit, not at the merge</span></div>
-                <div class="stat"><b>Four arms</b><span>nothing, a chat channel, a strong frontier prompt, greenlit</span></div>
-                <div class="stat"><b>Held out</b><span>a frozen test set, run once, nothing tuned after it</span></div>
-                <div class="stat"><b>Replay</b><span>real commit history re-run as two live agents, graded by git</span></div>
-              </div>
 
               <a class="btn small" href="https://grlt.ai" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
